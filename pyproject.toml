@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "online_store_system"
+version = "1.0.0"
+authors = [
+    { name = "Бенга К.І." }
+]
+description = "Консольна система управління інтернет-магазином"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+online-store = "main:main"
+
+[tool.setuptools]
+py-modules = ["store_system", "main"]

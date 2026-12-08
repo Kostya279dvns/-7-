@@ -1,0 +1,7 @@
+{
+    "store_name": "TechMarket",
+    "max_price": 50000,
+    "page_size": 3,
+    "backup_path": "data/system.pkl",
+    "reports_dir": "reports"
+}
